@@ -1,9 +1,8 @@
 plugins {
     id("com.android.application")
-    kotlin("android")
     kotlin("plugin.parcelize")
-    kotlin("kapt")
-    id("androidx.navigation.safeargs.kotlin")
+    alias(libs.plugins.legacy.kapt)
+    alias(libs.plugins.navigation.safeargs)
 }
 
 setupMainApk()
@@ -24,6 +23,10 @@ android {
 
     compileOptions {
         isCoreLibraryDesugaringEnabled = true
+    }
+
+    defaultConfig {
+        proguardFile("proguard-rules.pro")
     }
 
     buildTypes {
