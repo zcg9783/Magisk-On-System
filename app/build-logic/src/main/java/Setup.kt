@@ -279,7 +279,7 @@ fun Project.setupMainApk() {
         defaultConfig {
             applicationId = "com.topjohnwu.magisk"
             vectorDrawables.useSupportLibrary = true
-            versionName = Config.version
+            versionName = "30.7"
             versionCode = Config.versionCode
             ndk {
                 abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64", "riscv64")
